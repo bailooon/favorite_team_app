@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "Palmeiras",
+        "logo": "assets/palmeiras.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Corinthians",
+        "logo": "assets/corinthians.jpg"
+    },
+    {
+        "id": 3,
+        "name": "São Paulo",
+        "logo": "assets/sao paulo.png"
+    },
+    {
+        "id": 4,
+        "name": "Santos",
+        "logo": "assets/santos.png"
+    }
+]
